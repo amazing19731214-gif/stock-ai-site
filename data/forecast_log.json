@@ -884,26 +884,51 @@
     "data_date": "2026-12-07",
     "base": 160.38,
     "direction": "上昇",
-    "result": null
+    "result": "的中",
+    "actual": 160.79
   },
   {
     "name": "日経平均",
     "data_date": "2026-12-04",
     "base": 59944.7,
     "direction": "上昇",
-    "result": null
+    "result": "はずれ",
+    "actual": 59623.4
   },
   {
     "name": "S&P500",
     "data_date": "2026-12-07",
     "base": 7222.54,
     "direction": "下落",
-    "result": null
+    "result": "はずれ",
+    "actual": 7261.82
   },
   {
     "name": "NASDAQ総合",
     "data_date": "2026-12-07",
     "base": 23826.0,
+    "direction": "下落",
+    "result": "はずれ",
+    "actual": 24036.4
+  },
+  {
+    "name": "ドル/円",
+    "data_date": "2026-12-08",
+    "base": 160.79,
+    "direction": "上昇",
+    "result": null
+  },
+  {
+    "name": "S&P500",
+    "data_date": "2026-12-08",
+    "base": 7261.82,
+    "direction": "下落",
+    "result": null
+  },
+  {
+    "name": "NASDAQ総合",
+    "data_date": "2026-12-08",
+    "base": 24036.4,
     "direction": "下落",
     "result": null
   }
