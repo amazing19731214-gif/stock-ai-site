@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11 10:21",
+  "updated_at": "2026-12-12 10:20",
   "markets": {
     "jp": [
       {
         "name": "トヨタ自動車",
         "ticker": "7203.T",
         "code": "7203",
-        "price": 3361.0,
-        "change_pct": -0.36,
+        "price": 3365.0,
+        "change_pct": -0.24,
         "horizons": [
           {
             "key": "1d",
@@ -15,8 +15,8 @@
             "direction": "下落",
             "strength": "強め",
             "score": -3,
-            "range_low": 3274.08,
-            "range_high": 3447.92,
+            "range_low": 3277.99,
+            "range_high": 3452.01,
             "backtest": {
               "days": 485,
               "hit_rate": 48.7,
@@ -25,7 +25,7 @@
             "ml": {
               "direction": "どちらとも言えない",
               "strength": "",
-              "prob_up": 50.2,
+              "prob_up": 50.0,
               "backtest": {
                 "days": 283,
                 "hit_rate": 50.2
@@ -38,8 +38,8 @@
             "direction": "上昇",
             "strength": "弱め",
             "score": 2,
-            "range_low": 2962.66,
-            "range_high": 3759.34,
+            "range_low": 2966.25,
+            "range_high": 3763.75,
             "backtest": {
               "days": 399,
               "hit_rate": 55.4,
@@ -61,8 +61,8 @@
             "direction": "上昇",
             "strength": "強め",
             "score": 4,
-            "range_low": 2671.06,
-            "range_high": 4050.94,
+            "range_low": 2674.35,
+            "range_high": 4055.65,
             "backtest": {
               "days": 418,
               "hit_rate": 27.3,
@@ -71,7 +71,7 @@
             "ml": {
               "direction": "上昇",
               "strength": "弱め",
-              "prob_up": 54.1,
+              "prob_up": 54.2,
               "backtest": {
                 "days": 455,
                 "hit_rate": 42.2
@@ -209,15 +209,15 @@
           3419.0,
           3368.0,
           3373.0,
-          3361.0
+          3365.0
         ]
       },
       {
         "name": "ソニーグループ",
         "ticker": "6758.T",
         "code": "6758",
-        "price": 4083.0,
-        "change_pct": -0.85,
+        "price": 4091.0,
+        "change_pct": -0.66,
         "horizons": [
           {
             "key": "1d",
@@ -225,8 +225,8 @@
             "direction": "下落",
             "strength": "強め",
             "score": -3,
-            "range_low": 4008.21,
-            "range_high": 4157.79,
+            "range_low": 4016.13,
+            "range_high": 4165.87,
             "backtest": {
               "days": 488,
               "hit_rate": 46.9,
@@ -235,7 +235,7 @@
             "ml": {
               "direction": "どちらとも言えない",
               "strength": "",
-              "prob_up": 50.8,
+              "prob_up": 50.7,
               "backtest": {
                 "days": 365,
                 "hit_rate": 49.3
@@ -248,8 +248,8 @@
             "direction": "上昇",
             "strength": "弱め",
             "score": 2,
-            "range_low": 3740.26,
-            "range_high": 4425.74,
+            "range_low": 3747.92,
+            "range_high": 4434.08,
             "backtest": {
               "days": 423,
               "hit_rate": 55.8,
@@ -258,7 +258,7 @@
             "ml": {
               "direction": "上昇",
               "strength": "強め",
-              "prob_up": 67.8,
+              "prob_up": 67.2,
               "backtest": {
                 "days": 481,
                 "hit_rate": 55.5
@@ -271,8 +271,8 @@
             "direction": "上昇",
             "strength": "強め",
             "score": 4,
-            "range_low": 3489.36,
-            "range_high": 4676.64,
+            "range_low": 3496.76,
+            "range_high": 4685.24,
             "backtest": {
               "days": 467,
               "hit_rate": 60.0,
@@ -281,7 +281,7 @@
             "ml": {
               "direction": "どちらとも言えない",
               "strength": "",
-              "prob_up": 52.2,
+              "prob_up": 51.9,
               "backtest": {
                 "days": 492,
                 "hit_rate": 63.4
@@ -419,15 +419,15 @@
           4186.0,
           4200.0,
           4118.0,
-          4083.0
+          4091.0
         ]
       },
       {
         "name": "三菱UFJ FG",
         "ticker": "8306.T",
         "code": "8306",
-        "price": 3111.0,
-        "change_pct": -2.29,
+        "price": 3059.0,
+        "change_pct": -3.93,
         "horizons": [
           {
             "key": "1d",
@@ -435,8 +435,8 @@
             "direction": "下落",
             "strength": "強め",
             "score": -3,
-            "range_low": 3040.01,
-            "range_high": 3181.99,
+            "range_low": 2988.14,
+            "range_high": 3129.86,
             "backtest": {
               "days": 474,
               "hit_rate": 48.7,
@@ -445,7 +445,7 @@
             "ml": {
               "direction": "上昇",
               "strength": "強め",
-              "prob_up": 66.4,
+              "prob_up": 67.9,
               "backtest": {
                 "days": 345,
                 "hit_rate": 53.9
@@ -458,8 +458,8 @@
             "direction": "下落",
             "strength": "強め",
             "score": -4,
-            "range_low": 2785.7,
-            "range_high": 3436.3,
+            "range_low": 2734.3,
+            "range_high": 3383.7,
             "backtest": {
               "days": 439,
               "hit_rate": 67.9,
@@ -468,7 +468,7 @@
             "ml": {
               "direction": "上昇",
               "strength": "強め",
-              "prob_up": 97.9,
+              "prob_up": 98.1,
               "backtest": {
                 "days": 483,
                 "hit_rate": 73.3
@@ -481,8 +481,8 @@
             "direction": "下落",
             "strength": "弱め",
             "score": -2,
-            "range_low": 2547.57,
-            "range_high": 3674.43,
+            "range_low": 2496.59,
+            "range_high": 3621.41,
             "backtest": {
               "days": 466,
               "hit_rate": 77.3,
@@ -629,15 +629,15 @@
           3257.0,
           3167.0,
           3184.0,
-          3111.0
+          3059.0
         ]
       },
       {
         "name": "任天堂",
         "ticker": "7974.T",
         "code": "7974",
-        "price": 8777.0,
-        "change_pct": -2.93,
+        "price": 8763.0,
+        "change_pct": -3.09,
         "horizons": [
           {
             "key": "1d",
@@ -645,8 +645,8 @@
             "direction": "上昇",
             "strength": "弱め",
             "score": 1,
-            "range_low": 8559.83,
-            "range_high": 8994.17,
+            "range_low": 8545.88,
+            "range_high": 8980.12,
             "backtest": {
               "days": 483,
               "hit_rate": 50.9,
@@ -655,7 +655,7 @@
             "ml": {
               "direction": "下落",
               "strength": "弱め",
-              "prob_up": 45.9,
+              "prob_up": 46.0,
               "backtest": {
                 "days": 329,
                 "hit_rate": 48.9
@@ -668,8 +668,8 @@
             "direction": "上昇",
             "strength": "強め",
             "score": 4,
-            "range_low": 7781.8,
-            "range_high": 9772.2,
+            "range_low": 7768.02,
+            "range_high": 9757.98,
             "backtest": {
               "days": 426,
               "hit_rate": 58.5,
@@ -691,8 +691,8 @@
             "direction": "上昇",
             "strength": "強め",
             "score": 4,
-            "range_low": 7053.26,
-            "range_high": 10500.7,
+            "range_low": 7039.64,
+            "range_high": 10486.4,
             "backtest": {
               "days": 444,
               "hit_rate": 54.7,
@@ -701,7 +701,7 @@
             "ml": {
               "direction": "上昇",
               "strength": "弱め",
-              "prob_up": 59.9,
+              "prob_up": 59.8,
               "backtest": {
                 "days": 487,
                 "hit_rate": 30.4
@@ -839,15 +839,15 @@
           8401.0,
           8906.0,
           9042.0,
-          8777.0
+          8763.0
         ]
       },
       {
         "name": "東京エレクトロン",
         "ticker": "8035.T",
         "code": "8035",
-        "price": 7775.0,
-        "change_pct": -3.12,
+        "price": 7692.0,
+        "change_pct": -4.15,
         "horizons": [
           {
             "key": "1d",
@@ -855,8 +855,8 @@
             "direction": "下落",
             "strength": "強め",
             "score": -3,
-            "range_low": 7422.84,
-            "range_high": 8127.16,
+            "range_low": 7342.64,
+            "range_high": 8041.36,
             "backtest": {
               "days": 475,
               "hit_rate": 49.1,
@@ -865,7 +865,7 @@
             "ml": {
               "direction": "どちらとも言えない",
               "strength": "",
-              "prob_up": 50.5,
+              "prob_up": 51.4,
               "backtest": {
                 "days": 330,
                 "hit_rate": 50.9
@@ -878,8 +878,8 @@
             "direction": "下落",
             "strength": "強め",
             "score": -4,
-            "range_low": 6161.2,
-            "range_high": 9388.8,
+            "range_low": 6091.03,
+            "range_high": 9292.97,
             "backtest": {
               "days": 409,
               "hit_rate": 50.4,
@@ -888,7 +888,7 @@
             "ml": {
               "direction": "下落",
               "strength": "強め",
-              "prob_up": 32.4,
+              "prob_up": 31.6,
               "backtest": {
                 "days": 448,
                 "hit_rate": 47.3
@@ -901,8 +901,8 @@
             "direction": "下落",
             "strength": "強め",
             "score": -4,
-            "range_low": 4979.81,
-            "range_high": 10570.2,
+            "range_low": 4919.03,
+            "range_high": 10465.0,
             "backtest": {
               "days": 421,
               "hit_rate": 59.6,
@@ -911,7 +911,7 @@
             "ml": {
               "direction": "下落",
               "strength": "強め",
-              "prob_up": 25.9,
+              "prob_up": 25.8,
               "backtest": {
                 "days": 481,
                 "hit_rate": 38.9
@@ -1049,24 +1049,24 @@
           8783.0,
           8078.0,
           8025.0,
-          7775.0
+          7692.0
         ]
       },
       {
         "name": "ソフトバンクグループ",
         "ticker": "9984.T",
         "code": "9984",
-        "price": 3272.0,
-        "change_pct": -5.38,
+        "price": 3318.0,
+        "change_pct": -4.05,
         "horizons": [
           {
             "key": "1d",
             "label": "明日",
-            "direction": "下落",
+            "direction": "上昇",
             "strength": "弱め",
-            "score": -1,
-            "range_low": 3085.66,
-            "range_high": 3458.34,
+            "score": 1,
+            "range_low": 3129.52,
+            "range_high": 3506.48,
             "backtest": {
               "days": 476,
               "hit_rate": 50.8,
@@ -1075,7 +1075,7 @@
             "ml": {
               "direction": "どちらとも言えない",
               "strength": "",
-              "prob_up": 52.8,
+              "prob_up": 52.4,
               "backtest": {
                 "days": 319,
                 "hit_rate": 48.6
@@ -1086,10 +1086,10 @@
             "key": "1m",
             "label": "1ヶ月後",
             "direction": "下落",
-            "strength": "強め",
-            "score": -4,
-            "range_low": 2418.06,
-            "range_high": 4125.94,
+            "strength": "弱め",
+            "score": -2,
+            "range_low": 2454.27,
+            "range_high": 4181.73,
             "backtest": {
               "days": 418,
               "hit_rate": 54.3,
@@ -1098,7 +1098,7 @@
             "ml": {
               "direction": "上昇",
               "strength": "強め",
-              "prob_up": 75.9,
+              "prob_up": 76.5,
               "backtest": {
                 "days": 458,
                 "hit_rate": 50.7
@@ -1111,8 +1111,8 @@
             "direction": "下落",
             "strength": "強め",
             "score": -4,
-            "range_low": 1792.94,
-            "range_high": 4751.06,
+            "range_low": 1821.98,
+            "range_high": 4814.02,
             "backtest": {
               "days": 390,
               "hit_rate": 23.3,
@@ -1121,7 +1121,7 @@
             "ml": {
               "direction": "上昇",
               "strength": "強め",
-              "prob_up": 91.3,
+              "prob_up": 91.1,
               "backtest": {
                 "days": 480,
                 "hit_rate": 50.4
@@ -1259,7 +1259,7 @@
           3362.0,
           3300.0,
           3458.0,
-          3272.0
+          3318.0
         ]
       }
     ],
@@ -1268,29 +1268,29 @@
         "name": "アップル",
         "ticker": "AAPL",
         "code": "AAPL",
-        "price": 352.27,
-        "change_pct": -0.5,
+        "price": 341.43,
+        "change_pct": -3.08,
         "horizons": [
           {
             "key": "1d",
             "label": "明日",
-            "direction": "どちらとも言えない",
-            "strength": "",
-            "score": 0,
-            "range_low": 347.7,
-            "range_high": 356.84,
+            "direction": "下落",
+            "strength": "強め",
+            "score": -3,
+            "range_low": 336.78,
+            "range_high": 346.08,
             "backtest": {
-              "days": 486,
-              "hit_rate": 48.8,
+              "days": 485,
+              "hit_rate": 48.9,
               "always_up_rate": 52.4
             },
             "ml": {
-              "direction": "どちらとも言えない",
-              "strength": "",
-              "prob_up": 51.3,
+              "direction": "下落",
+              "strength": "弱め",
+              "prob_up": 45.5,
               "backtest": {
-                "days": 314,
-                "hit_rate": 53.2
+                "days": 302,
+                "hit_rate": 53.6
               }
             }
           },
@@ -1298,22 +1298,22 @@
             "key": "1m",
             "label": "1ヶ月後",
             "direction": "上昇",
-            "strength": "強め",
-            "score": 4,
-            "range_low": 331.31,
-            "range_high": 373.23,
+            "strength": "弱め",
+            "score": 2,
+            "range_low": 320.12,
+            "range_high": 362.74,
             "backtest": {
-              "days": 427,
-              "hit_rate": 56.7,
-              "always_up_rate": 63.6
+              "days": 428,
+              "hit_rate": 56.5,
+              "always_up_rate": 63.4
             },
             "ml": {
               "direction": "上昇",
               "strength": "強め",
-              "prob_up": 65.6,
+              "prob_up": 67.5,
               "backtest": {
                 "days": 422,
-                "hit_rate": 64.2
+                "hit_rate": 63.7
               }
             }
           },
@@ -1323,8 +1323,8 @@
             "direction": "上昇",
             "strength": "強め",
             "score": 4,
-            "range_low": 315.96,
-            "range_high": 388.58,
+            "range_low": 304.53,
+            "range_high": 378.33,
             "backtest": {
               "days": 447,
               "hit_rate": 54.4,
@@ -1332,17 +1332,16 @@
             },
             "ml": {
               "direction": "上昇",
-              "strength": "強め",
-              "prob_up": 60.5,
+              "strength": "弱め",
+              "prob_up": 59.5,
               "backtest": {
-                "days": 434,
-                "hit_rate": 67.3
+                "days": 437,
+                "hit_rate": 67.5
               }
             }
           }
         ],
         "history": [
-          306.84,
           301.05,
           290.08,
           291.11,
@@ -1471,15 +1470,16 @@
           345.87,
           349.46,
           354.05,
-          352.27
+          352.27,
+          341.43
         ]
       },
       {
         "name": "エヌビディア",
         "ticker": "NVDA",
         "code": "NVDA",
-        "price": 132.82,
-        "change_pct": 2.28,
+        "price": 125.57,
+        "change_pct": -5.46,
         "horizons": [
           {
             "key": "1d",
@@ -1487,20 +1487,20 @@
             "direction": "下落",
             "strength": "強め",
             "score": -3,
-            "range_low": 125.76,
-            "range_high": 139.88,
+            "range_low": 118.85,
+            "range_high": 132.29,
             "backtest": {
               "days": 487,
-              "hit_rate": 47.8,
-              "always_up_rate": 50.8
+              "hit_rate": 48.0,
+              "always_up_rate": 50.6
             },
             "ml": {
-              "direction": "上昇",
-              "strength": "弱め",
-              "prob_up": 54.0,
+              "direction": "どちらとも言えない",
+              "strength": "",
+              "prob_up": 52.8,
               "backtest": {
-                "days": 402,
-                "hit_rate": 50.0
+                "days": 407,
+                "hit_rate": 49.9
               }
             }
           },
@@ -1510,17 +1510,17 @@
             "direction": "下落",
             "strength": "強め",
             "score": -4,
-            "range_low": 100.47,
-            "range_high": 165.17,
+            "range_low": 94.798,
+            "range_high": 156.34,
             "backtest": {
               "days": 397,
-              "hit_rate": 48.6,
+              "hit_rate": 48.9,
               "always_up_rate": 54.8
             },
             "ml": {
               "direction": "上昇",
               "strength": "強め",
-              "prob_up": 72.2,
+              "prob_up": 72.4,
               "backtest": {
                 "days": 459,
                 "hit_rate": 56.6
@@ -1533,26 +1533,25 @@
             "direction": "下落",
             "strength": "強め",
             "score": -4,
-            "range_low": 76.785,
-            "range_high": 188.86,
+            "range_low": 72.271,
+            "range_high": 178.87,
             "backtest": {
               "days": 456,
-              "hit_rate": 48.7,
-              "always_up_rate": 65.6
+              "hit_rate": 48.5,
+              "always_up_rate": 65.4
             },
             "ml": {
               "direction": "上昇",
               "strength": "強め",
-              "prob_up": 94.0,
+              "prob_up": 94.1,
               "backtest": {
                 "days": 500,
-                "hit_rate": 65.6
+                "hit_rate": 65.4
               }
             }
           }
         ],
         "history": [
-          204.54,
           208.07,
           207.63,
           199.88,
@@ -1681,36 +1680,37 @@
           138.81,
           130.87,
           129.86,
-          132.82
+          132.82,
+          125.57
         ]
       },
       {
         "name": "マイクロソフト",
         "ticker": "MSFT",
         "code": "MSFT",
-        "price": 457.89,
-        "change_pct": -3.98,
+        "price": 441.6,
+        "change_pct": -3.56,
         "horizons": [
           {
             "key": "1d",
             "label": "明日",
             "direction": "下落",
-            "strength": "強め",
-            "score": -3,
-            "range_low": 448.86,
-            "range_high": 466.92,
+            "strength": "弱め",
+            "score": -2,
+            "range_low": 432.7,
+            "range_high": 450.5,
             "backtest": {
               "days": 481,
               "hit_rate": 49.7,
-              "always_up_rate": 51.0
+              "always_up_rate": 50.8
             },
             "ml": {
               "direction": "上昇",
               "strength": "弱め",
-              "prob_up": 53.8,
+              "prob_up": 56.8,
               "backtest": {
-                "days": 387,
-                "hit_rate": 45.0
+                "days": 389,
+                "hit_rate": 44.5
               }
             }
           },
@@ -1720,20 +1720,20 @@
             "direction": "下落",
             "strength": "強め",
             "score": -4,
-            "range_low": 416.52,
-            "range_high": 499.26,
+            "range_low": 400.82,
+            "range_high": 482.38,
             "backtest": {
               "days": 439,
-              "hit_rate": 55.6,
-              "always_up_rate": 48.8
+              "hit_rate": 55.4,
+              "always_up_rate": 48.6
             },
             "ml": {
               "direction": "上昇",
               "strength": "強め",
-              "prob_up": 77.8,
+              "prob_up": 74.9,
               "backtest": {
-                "days": 440,
-                "hit_rate": 50.5
+                "days": 439,
+                "hit_rate": 50.1
               }
             }
           },
@@ -1743,26 +1743,25 @@
             "direction": "上昇",
             "strength": "弱め",
             "score": 2,
-            "range_low": 386.23,
-            "range_high": 529.55,
+            "range_low": 370.97,
+            "range_high": 512.23,
             "backtest": {
               "days": 432,
-              "hit_rate": 35.0,
-              "always_up_rate": 56.0
+              "hit_rate": 34.7,
+              "always_up_rate": 55.8
             },
             "ml": {
               "direction": "上昇",
               "strength": "強め",
-              "prob_up": 88.8,
+              "prob_up": 90.1,
               "backtest": {
                 "days": 484,
-                "hit_rate": 58.9
+                "hit_rate": 58.7
               }
             }
           }
         ],
         "history": [
-          415.09,
           410.17,
           401.88,
           395.85,
@@ -1891,15 +1890,16 @@
           450.0,
           458.57,
           476.88,
-          457.89
+          457.89,
+          441.6
         ]
       },
       {
         "name": "アマゾン",
         "ticker": "AMZN",
         "code": "AMZN",
-        "price": 257.55,
-        "change_pct": -0.72,
+        "price": 249.89,
+        "change_pct": -2.97,
         "horizons": [
           {
             "key": "1d",
@@ -1907,72 +1907,71 @@
             "direction": "下落",
             "strength": "強め",
             "score": -3,
-            "range_low": 251.78,
-            "range_high": 263.32,
+            "range_low": 244.21,
+            "range_high": 255.57,
             "backtest": {
               "days": 484,
               "hit_rate": 46.3,
-              "always_up_rate": 50.6
+              "always_up_rate": 50.4
             },
             "ml": {
               "direction": "下落",
               "strength": "弱め",
-              "prob_up": 45.8,
+              "prob_up": 44.9,
               "backtest": {
-                "days": 343,
-                "hit_rate": 53.6
+                "days": 349,
+                "hit_rate": 53.0
               }
             }
           },
           {
             "key": "1m",
             "label": "1ヶ月後",
-            "direction": "上昇",
-            "strength": "弱め",
-            "score": 2,
-            "range_low": 231.1,
-            "range_high": 284.0,
+            "direction": "どちらとも言えない",
+            "strength": "",
+            "score": 0,
+            "range_low": 223.88,
+            "range_high": 275.9,
             "backtest": {
               "days": 383,
-              "hit_rate": 36.8,
-              "always_up_rate": 57.2
+              "hit_rate": 36.6,
+              "always_up_rate": 57.0
             },
             "ml": {
               "direction": "上昇",
               "strength": "弱め",
-              "prob_up": 58.0,
+              "prob_up": 59.5,
               "backtest": {
                 "days": 493,
-                "hit_rate": 53.3
+                "hit_rate": 53.1
               }
             }
           },
           {
             "key": "3m",
             "label": "3ヶ月後",
-            "direction": "上昇",
-            "strength": "弱め",
-            "score": 2,
-            "range_low": 211.74,
-            "range_high": 303.36,
+            "direction": "どちらとも言えない",
+            "strength": "",
+            "score": 0,
+            "range_low": 204.84,
+            "range_high": 294.94,
             "backtest": {
               "days": 430,
-              "hit_rate": 41.9,
-              "always_up_rate": 61.6
+              "hit_rate": 41.6,
+              "always_up_rate": 61.4
             },
             "ml": {
               "direction": "上昇",
               "strength": "強め",
-              "prob_up": 66.3,
+              "prob_up": 74.7,
               "backtest": {
                 "days": 485,
-                "hit_rate": 61.9
+                "hit_rate": 61.6
               }
             }
           }
         ],
         "history": [
-          246.03,
           245.22,
           244.19,
           238.0,
@@ -2101,15 +2100,16 @@
           254.52,
           255.26,
           259.43,
-          257.55
+          257.55,
+          249.89
         ]
       },
       {
         "name": "テスラ",
         "ticker": "TSLA",
         "code": "TSLA",
-        "price": 349.02,
-        "change_pct": -4.3,
+        "price": 347.87,
+        "change_pct": -0.33,
         "horizons": [
           {
             "key": "1d",
@@ -2117,20 +2117,20 @@
             "direction": "下落",
             "strength": "強め",
             "score": -3,
-            "range_low": 336.61,
-            "range_high": 361.43,
+            "range_low": 335.5,
+            "range_high": 360.24,
             "backtest": {
               "days": 480,
               "hit_rate": 47.1,
-              "always_up_rate": 49.8
+              "always_up_rate": 49.6
             },
             "ml": {
               "direction": "どちらとも言えない",
               "strength": "",
-              "prob_up": 52.0,
+              "prob_up": 51.1,
               "backtest": {
                 "days": 294,
-                "hit_rate": 48.6
+                "hit_rate": 48.3
               }
             }
           },
@@ -2140,20 +2140,20 @@
             "direction": "下落",
             "strength": "弱め",
             "score": -2,
-            "range_low": 292.15,
-            "range_high": 405.89,
+            "range_low": 291.19,
+            "range_high": 404.55,
             "backtest": {
               "days": 380,
-              "hit_rate": 43.4,
-              "always_up_rate": 51.6
+              "hit_rate": 43.2,
+              "always_up_rate": 51.4
             },
             "ml": {
               "direction": "上昇",
               "strength": "弱め",
-              "prob_up": 58.9,
+              "prob_up": 57.1,
               "backtest": {
-                "days": 435,
-                "hit_rate": 52.6
+                "days": 434,
+                "hit_rate": 53.7
               }
             }
           },
@@ -2163,26 +2163,25 @@
             "direction": "下落",
             "strength": "弱め",
             "score": -2,
-            "range_low": 250.52,
-            "range_high": 447.52,
+            "range_low": 249.7,
+            "range_high": 446.04,
             "backtest": {
               "days": 364,
               "hit_rate": 43.1,
-              "always_up_rate": 55.6
+              "always_up_rate": 55.4
             },
             "ml": {
               "direction": "上昇",
               "strength": "強め",
-              "prob_up": 61.0,
+              "prob_up": 63.6,
               "backtest": {
-                "days": 480,
-                "hit_rate": 73.5
+                "days": 478,
+                "hit_rate": 73.8
               }
             }
           }
         ],
         "history": [
-          391.0,
           408.95,
           396.68,
           381.59,
@@ -2311,36 +2310,37 @@
           410.65,
           368.12,
           364.7,
-          349.02
+          349.02,
+          347.87
         ]
       },
       {
         "name": "アルファベット",
         "ticker": "GOOGL",
         "code": "GOOGL",
-        "price": 282.54,
-        "change_pct": -0.71,
+        "price": 271.98,
+        "change_pct": -3.74,
         "horizons": [
           {
             "key": "1d",
             "label": "明日",
             "direction": "下落",
-            "strength": "弱め",
-            "score": -1,
-            "range_low": 275.18,
-            "range_high": 289.9,
+            "strength": "強め",
+            "score": -3,
+            "range_low": 264.79,
+            "range_high": 279.17,
             "backtest": {
               "days": 476,
               "hit_rate": 51.3,
-              "always_up_rate": 51.0
+              "always_up_rate": 50.8
             },
             "ml": {
               "direction": "下落",
               "strength": "弱め",
-              "prob_up": 46.1,
+              "prob_up": 45.5,
               "backtest": {
-                "days": 385,
-                "hit_rate": 51.2
+                "days": 382,
+                "hit_rate": 52.6
               }
             }
           },
@@ -2348,22 +2348,22 @@
             "key": "1m",
             "label": "1ヶ月後",
             "direction": "下落",
-            "strength": "強め",
-            "score": -4,
-            "range_low": 248.8,
-            "range_high": 316.28,
+            "strength": "弱め",
+            "score": -2,
+            "range_low": 239.04,
+            "range_high": 304.92,
             "backtest": {
               "days": 423,
               "hit_rate": 57.7,
-              "always_up_rate": 57.8
+              "always_up_rate": 57.6
             },
             "ml": {
-              "direction": "どちらとも言えない",
-              "strength": "",
-              "prob_up": 52.3,
+              "direction": "上昇",
+              "strength": "弱め",
+              "prob_up": 57.5,
               "backtest": {
-                "days": 452,
-                "hit_rate": 48.9
+                "days": 449,
+                "hit_rate": 48.6
               }
             }
           },
@@ -2373,26 +2373,25 @@
             "direction": "下落",
             "strength": "強め",
             "score": -4,
-            "range_low": 224.1,
-            "range_high": 340.98,
+            "range_low": 214.92,
+            "range_high": 329.04,
             "backtest": {
               "days": 399,
               "hit_rate": 44.1,
-              "always_up_rate": 63.6
+              "always_up_rate": 63.4
             },
             "ml": {
               "direction": "上昇",
               "strength": "強め",
-              "prob_up": 70.6,
+              "prob_up": 74.3,
               "backtest": {
-                "days": 475,
-                "hit_rate": 57.5
+                "days": 476,
+                "hit_rate": 57.1
               }
             }
           }
         ],
         "history": [
-          367.79,
           362.8,
           363.75,
           355.88,
@@ -2521,7 +2520,8 @@
           285.17,
           287.75,
           284.55,
-          282.54
+          282.54,
+          271.98
         ]
       }
     ]

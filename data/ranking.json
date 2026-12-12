@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 10:21",
+  "updated_at": "2026-12-12 10:20",
   "markets": {
     "jp": {
       "data_date": "2026-12-11",
@@ -10,124 +10,124 @@
             {
               "code": "9433",
               "name": "KDDI",
-              "price": 2849.0,
-              "change_pct": 0.85
+              "price": 2861.5,
+              "change_pct": 1.29
             },
             {
               "code": "9434",
               "name": "ソフトバンク",
-              "price": 243.1,
-              "change_pct": 0.58
-            },
-            {
-              "code": "9432",
-              "name": "NTT",
-              "price": 175.8,
-              "change_pct": 0.51
+              "price": 244.6,
+              "change_pct": 1.2
             },
             {
               "code": "9020",
               "name": "JR東日本",
-              "price": 3991.0,
-              "change_pct": -0.1
+              "price": 4026.0,
+              "change_pct": 0.78
+            },
+            {
+              "code": "9432",
+              "name": "NTT",
+              "price": 175.7,
+              "change_pct": 0.46
+            },
+            {
+              "code": "8801",
+              "name": "三井不動産",
+              "price": 1550.0,
+              "change_pct": 0.32
             },
             {
               "code": "9022",
               "name": "JR東海",
-              "price": 4372.0,
-              "change_pct": -0.21
-            },
-            {
-              "code": "7011",
-              "name": "三菱重工業",
-              "price": 3062.0,
-              "change_pct": -0.29
-            },
-            {
-              "code": "6902",
-              "name": "デンソー",
-              "price": 1967.5,
-              "change_pct": -0.35
-            },
-            {
-              "code": "7203",
-              "name": "トヨタ自動車",
-              "price": 3361.0,
-              "change_pct": -0.36
+              "price": 4380.0,
+              "change_pct": -0.02
             },
             {
               "code": "2914",
               "name": "日本たばこ産業",
-              "price": 6067.0,
-              "change_pct": -0.38
+              "price": 6085.0,
+              "change_pct": -0.08
             },
             {
-              "code": "3382",
-              "name": "セブン&アイHD",
-              "price": 2207.5,
-              "change_pct": -0.67
+              "code": "6902",
+              "name": "デンソー",
+              "price": 1971.0,
+              "change_pct": -0.18
+            },
+            {
+              "code": "7203",
+              "name": "トヨタ自動車",
+              "price": 3365.0,
+              "change_pct": -0.24
+            },
+            {
+              "code": "7201",
+              "name": "日産自動車",
+              "price": 236.9,
+              "change_pct": -0.46
             }
           ],
           "losers": [
             {
               "code": "6098",
               "name": "リクルートHD",
-              "price": 16680.0,
-              "change_pct": -5.84
+              "price": 16080.0,
+              "change_pct": -9.23
             },
             {
               "code": "6981",
               "name": "村田製作所",
-              "price": 5147.0,
-              "change_pct": -5.54
-            },
-            {
-              "code": "9984",
-              "name": "ソフトバンクグループ",
-              "price": 3277.0,
-              "change_pct": -5.23
-            },
-            {
-              "code": "2802",
-              "name": "味の素",
-              "price": 4175.0,
-              "change_pct": -4.55
-            },
-            {
-              "code": "6752",
-              "name": "パナソニックHD",
-              "price": 2897.0,
-              "change_pct": -4.2
-            },
-            {
-              "code": "6857",
-              "name": "アドバンテスト",
-              "price": 25960.0,
-              "change_pct": -3.91
-            },
-            {
-              "code": "6501",
-              "name": "日立製作所",
-              "price": 5397.0,
-              "change_pct": -3.5
+              "price": 5103.0,
+              "change_pct": -6.35
             },
             {
               "code": "9983",
               "name": "ファーストリテイリング",
-              "price": 77220.0,
-              "change_pct": -3.28
+              "price": 75270.0,
+              "change_pct": -5.72
             },
             {
-              "code": "6273",
-              "name": "SMC",
-              "price": 61200.0,
-              "change_pct": -3.21
+              "code": "6857",
+              "name": "アドバンテスト",
+              "price": 25500.0,
+              "change_pct": -5.61
+            },
+            {
+              "code": "6501",
+              "name": "日立製作所",
+              "price": 5306.0,
+              "change_pct": -5.13
+            },
+            {
+              "code": "2802",
+              "name": "味の素",
+              "price": 4154.0,
+              "change_pct": -5.03
+            },
+            {
+              "code": "8411",
+              "name": "みずほFG",
+              "price": 7347.0,
+              "change_pct": -4.84
             },
             {
               "code": "4063",
               "name": "信越化学工業",
-              "price": 5537.0,
-              "change_pct": -3.2
+              "price": 5466.0,
+              "change_pct": -4.44
+            },
+            {
+              "code": "6273",
+              "name": "SMC",
+              "price": 60430.0,
+              "change_pct": -4.43
+            },
+            {
+              "code": "8316",
+              "name": "三井住友FG",
+              "price": 2920.5,
+              "change_pct": -4.4
             }
           ]
         },
@@ -137,81 +137,81 @@
             {
               "code": "6098",
               "name": "リクルートHD",
-              "price": 16680.0,
-              "change_pct": 89.05,
+              "price": 16080.0,
+              "change_pct": 82.25,
               "ref_price": 8823.06,
               "ref_date": "2025-12-30"
             },
             {
               "code": "6981",
               "name": "村田製作所",
-              "price": 5147.0,
-              "change_pct": 60.76,
+              "price": 5103.0,
+              "change_pct": 59.39,
               "ref_price": 3201.6,
               "ref_date": "2025-12-30"
             },
             {
               "code": "8766",
               "name": "東京海上HD",
-              "price": 584.8,
-              "change_pct": 55.45,
+              "price": 583.6,
+              "change_pct": 55.13,
               "ref_price": 376.19,
               "ref_date": "2025-12-30"
             },
             {
               "code": "4502",
               "name": "武田薬品工業",
-              "price": 7116.0,
-              "change_pct": 52.36,
+              "price": 7102.0,
+              "change_pct": 52.06,
               "ref_price": 4670.47,
               "ref_date": "2025-12-30"
             },
             {
               "code": "8058",
               "name": "三菱商事",
-              "price": 5199.0,
-              "change_pct": 48.29,
+              "price": 5149.0,
+              "change_pct": 46.86,
               "ref_price": 3506.06,
               "ref_date": "2025-12-30"
             },
             {
               "code": "6752",
               "name": "パナソニックHD",
-              "price": 2897.0,
-              "change_pct": 45.13,
+              "price": 2912.5,
+              "change_pct": 45.9,
               "ref_price": 1996.19,
+              "ref_date": "2025-12-30"
+            },
+            {
+              "code": "4452",
+              "name": "花王",
+              "price": 4151.0,
+              "change_pct": 34.2,
+              "ref_price": 3093.19,
               "ref_date": "2025-12-30"
             },
             {
               "code": "9983",
               "name": "ファーストリテイリング",
-              "price": 77220.0,
-              "change_pct": 37.28,
+              "price": 75270.0,
+              "change_pct": 33.81,
               "ref_price": 56251.0,
               "ref_date": "2025-12-30"
             },
             {
               "code": "8411",
               "name": "みずほFG",
-              "price": 7505.0,
-              "change_pct": 34.71,
+              "price": 7347.0,
+              "change_pct": 31.88,
               "ref_price": 5571.17,
               "ref_date": "2025-12-30"
             },
             {
               "code": "6861",
               "name": "キーエンス",
-              "price": 14975.0,
-              "change_pct": 33.29,
+              "price": 14700.0,
+              "change_pct": 30.84,
               "ref_price": 11235.3,
-              "ref_date": "2025-12-30"
-            },
-            {
-              "code": "4452",
-              "name": "花王",
-              "price": 4104.0,
-              "change_pct": 32.68,
-              "ref_price": 3093.19,
               "ref_date": "2025-12-30"
             }
           ],
@@ -219,80 +219,80 @@
             {
               "code": "7201",
               "name": "日産自動車",
-              "price": 236.3,
-              "change_pct": -39.43,
+              "price": 236.9,
+              "change_pct": -39.27,
               "ref_price": 390.1,
               "ref_date": "2025-12-30"
             },
             {
               "code": "9984",
               "name": "ソフトバンクグループ",
-              "price": 3277.0,
-              "change_pct": -25.35,
+              "price": 3318.0,
+              "change_pct": -24.42,
               "ref_price": 4390.0,
               "ref_date": "2025-12-30"
             },
             {
               "code": "7011",
               "name": "三菱重工業",
-              "price": 3062.0,
-              "change_pct": -19.74,
+              "price": 3017.0,
+              "change_pct": -20.92,
               "ref_price": 3815.3,
               "ref_date": "2025-12-30"
             },
             {
               "code": "6594",
               "name": "ニデック",
-              "price": 1735.0,
-              "change_pct": -18.62,
+              "price": 1725.0,
+              "change_pct": -19.09,
               "ref_price": 2132.0,
               "ref_date": "2025-12-30"
             },
             {
               "code": "7974",
               "name": "任天堂",
-              "price": 8777.0,
-              "change_pct": -14.73,
+              "price": 8763.0,
+              "change_pct": -14.86,
               "ref_price": 10292.8,
-              "ref_date": "2025-12-30"
-            },
-            {
-              "code": "8801",
-              "name": "三井不動産",
-              "price": 1534.5,
-              "change_pct": -11.8,
-              "ref_price": 1739.8,
               "ref_date": "2025-12-30"
             },
             {
               "code": "4519",
               "name": "中外製薬",
-              "price": 7256.0,
-              "change_pct": -11.19,
+              "price": 7214.0,
+              "change_pct": -11.7,
               "ref_price": 8169.82,
+              "ref_date": "2025-12-30"
+            },
+            {
+              "code": "8801",
+              "name": "三井不動産",
+              "price": 1550.0,
+              "change_pct": -10.91,
+              "ref_price": 1739.8,
               "ref_date": "2025-12-30"
             },
             {
               "code": "4568",
               "name": "第一三共",
-              "price": 2931.0,
-              "change_pct": -9.68,
+              "price": 2920.0,
+              "change_pct": -10.02,
               "ref_price": 3245.07,
               "ref_date": "2025-12-30"
             },
             {
               "code": "6954",
               "name": "ファナック",
-              "price": 5513.0,
-              "change_pct": -7.36,
+              "price": 5426.0,
+              "change_pct": -8.83,
               "ref_price": 5951.24,
               "ref_date": "2025-12-30"
             },
             {
               "code": "6902",
               "name": "デンソー",
-              "price": 1967.5,
-              "change_pct": -5.34,
+              "price": 1971.0,
+              "change_pct": -5.17,
               "ref_price": 2078.48,
               "ref_date": "2025-12-30"
             }
@@ -304,81 +304,81 @@
             {
               "code": "6098",
               "name": "リクルートHD",
-              "price": 16680.0,
-              "change_pct": 105.7,
+              "price": 16080.0,
+              "change_pct": 98.3,
               "ref_price": 8108.99,
               "ref_date": "2025-12-11"
             },
             {
               "code": "4502",
               "name": "武田薬品工業",
-              "price": 7116.0,
-              "change_pct": 64.77,
+              "price": 7102.0,
+              "change_pct": 64.44,
               "ref_price": 4318.85,
               "ref_date": "2025-12-11"
             },
             {
               "code": "8766",
               "name": "東京海上HD",
-              "price": 584.8,
-              "change_pct": 62.81,
+              "price": 583.6,
+              "change_pct": 62.48,
               "ref_price": 359.19,
               "ref_date": "2025-12-11"
             },
             {
               "code": "6981",
               "name": "村田製作所",
-              "price": 5147.0,
-              "change_pct": 57.8,
+              "price": 5103.0,
+              "change_pct": 56.45,
               "ref_price": 3261.77,
               "ref_date": "2025-12-11"
             },
             {
               "code": "6752",
               "name": "パナソニックHD",
-              "price": 2897.0,
-              "change_pct": 44.34,
+              "price": 2912.5,
+              "change_pct": 45.11,
               "ref_price": 2007.05,
               "ref_date": "2025-12-11"
             },
             {
               "code": "8058",
               "name": "三菱商事",
-              "price": 5199.0,
-              "change_pct": 42.91,
+              "price": 5149.0,
+              "change_pct": 41.53,
               "ref_price": 3638.06,
               "ref_date": "2025-12-11"
             },
             {
               "code": "9983",
               "name": "ファーストリテイリング",
-              "price": 77220.0,
-              "change_pct": 40.71,
+              "price": 75270.0,
+              "change_pct": 37.16,
               "ref_price": 54877.8,
               "ref_date": "2025-12-11"
             },
             {
               "code": "6861",
               "name": "キーエンス",
-              "price": 14975.0,
-              "change_pct": 38.19,
+              "price": 14700.0,
+              "change_pct": 35.65,
               "ref_price": 10836.9,
-              "ref_date": "2025-12-11"
-            },
-            {
-              "code": "8411",
-              "name": "みずほFG",
-              "price": 7505.0,
-              "change_pct": 37.83,
-              "ref_price": 5445.09,
               "ref_date": "2025-12-11"
             },
             {
               "code": "4452",
               "name": "花王",
-              "price": 4104.0,
-              "change_pct": 33.97,
+              "price": 4151.0,
+              "change_pct": 35.5,
               "ref_price": 3063.45,
+              "ref_date": "2025-12-11"
+            },
+            {
+              "code": "8411",
+              "name": "みずほFG",
+              "price": 7347.0,
+              "change_pct": 34.93,
+              "ref_price": 5445.09,
               "ref_date": "2025-12-11"
             }
           ],
@@ -386,80 +386,80 @@
             {
               "code": "7201",
               "name": "日産自動車",
-              "price": 236.3,
-              "change_pct": -39.55,
+              "price": 236.9,
+              "change_pct": -39.4,
               "ref_price": 390.9,
               "ref_date": "2025-12-11"
             },
             {
               "code": "7011",
               "name": "三菱重工業",
-              "price": 3062.0,
-              "change_pct": -23.91,
+              "price": 3017.0,
+              "change_pct": -25.02,
               "ref_price": 4023.95,
               "ref_date": "2025-12-11"
             },
             {
               "code": "9984",
               "name": "ソフトバンクグループ",
-              "price": 3277.0,
-              "change_pct": -23.73,
+              "price": 3318.0,
+              "change_pct": -22.77,
               "ref_price": 4296.46,
               "ref_date": "2025-12-11"
             },
             {
               "code": "7974",
               "name": "任天堂",
-              "price": 8777.0,
-              "change_pct": -20.75,
+              "price": 8763.0,
+              "change_pct": -20.87,
               "ref_price": 11074.8,
               "ref_date": "2025-12-11"
             },
             {
               "code": "6594",
               "name": "ニデック",
-              "price": 1735.0,
-              "change_pct": -13.03,
+              "price": 1725.0,
+              "change_pct": -13.53,
               "ref_price": 1995.0,
-              "ref_date": "2025-12-11"
-            },
-            {
-              "code": "8801",
-              "name": "三井不動産",
-              "price": 1534.5,
-              "change_pct": -11.68,
-              "ref_price": 1737.36,
               "ref_date": "2025-12-11"
             },
             {
               "code": "4519",
               "name": "中外製薬",
-              "price": 7256.0,
-              "change_pct": -11.04,
+              "price": 7214.0,
+              "change_pct": -11.56,
               "ref_price": 8156.53,
+              "ref_date": "2025-12-11"
+            },
+            {
+              "code": "8801",
+              "name": "三井不動産",
+              "price": 1550.0,
+              "change_pct": -10.78,
+              "ref_price": 1737.36,
               "ref_date": "2025-12-11"
             },
             {
               "code": "4568",
               "name": "第一三共",
-              "price": 2931.0,
-              "change_pct": -10.0,
+              "price": 2920.0,
+              "change_pct": -10.34,
               "ref_price": 3256.7,
               "ref_date": "2025-12-11"
             },
             {
               "code": "6954",
               "name": "ファナック",
-              "price": 5513.0,
-              "change_pct": -6.0,
+              "price": 5426.0,
+              "change_pct": -7.49,
               "ref_price": 5865.16,
               "ref_date": "2025-12-11"
             },
             {
               "code": "6902",
               "name": "デンソー",
-              "price": 1967.5,
-              "change_pct": -2.56,
+              "price": 1971.0,
+              "change_pct": -2.39,
               "ref_price": 2019.25,
               "ref_date": "2025-12-11"
             }
@@ -468,132 +468,132 @@
       }
     },
     "us": {
-      "data_date": "2026-12-09",
+      "data_date": "2026-12-10",
       "periods": {
         "day": {
           "count": 42,
           "gainers": [
             {
-              "code": "AMD",
-              "name": "AMD",
-              "price": 437.85,
-              "change_pct": 4.51
-            },
-            {
-              "code": "INTC",
-              "name": "インテル",
-              "price": 57.55,
-              "change_pct": 3.97
-            },
-            {
-              "code": "CSCO",
-              "name": "シスコシステムズ",
-              "price": 120.57,
-              "change_pct": 3.04
-            },
-            {
-              "code": "QCOM",
-              "name": "クアルコム",
-              "price": 160.97,
-              "change_pct": 2.72
-            },
-            {
-              "code": "NKE",
-              "name": "ナイキ",
-              "price": 35.25,
-              "change_pct": 2.53
-            },
-            {
-              "code": "NVDA",
-              "name": "エヌビディア",
-              "price": 132.82,
-              "change_pct": 2.28
-            },
-            {
-              "code": "ORCL",
-              "name": "オラクル",
-              "price": 99.35,
-              "change_pct": 2.23
-            },
-            {
               "code": "AVGO",
               "name": "ブロードコム",
-              "price": 316.37,
-              "change_pct": 1.39
-            },
-            {
-              "code": "NFLX",
-              "name": "ネットフリックス",
-              "price": 59.94,
-              "change_pct": 0.81
-            },
-            {
-              "code": "HD",
-              "name": "ホーム・デポ",
-              "price": 350.62,
-              "change_pct": 0.63
-            }
-          ],
-          "losers": [
-            {
-              "code": "ADBE",
-              "name": "アドビ",
-              "price": 208.1,
-              "change_pct": -5.66
-            },
-            {
-              "code": "CRM",
-              "name": "セールスフォース",
-              "price": 174.77,
-              "change_pct": -4.7
-            },
-            {
-              "code": "TSLA",
-              "name": "テスラ",
-              "price": 349.02,
-              "change_pct": -4.3
-            },
-            {
-              "code": "MSFT",
-              "name": "マイクロソフト",
-              "price": 457.89,
-              "change_pct": -3.98
+              "price": 322.66,
+              "change_pct": 1.99
             },
             {
               "code": "T",
               "name": "AT&T",
-              "price": 22.33,
-              "change_pct": -2.45
+              "price": 22.47,
+              "change_pct": 0.63
+            },
+            {
+              "code": "ABBV",
+              "name": "アッヴィ",
+              "price": 293.04,
+              "change_pct": 0.51
+            },
+            {
+              "code": "MCD",
+              "name": "マクドナルド",
+              "price": 283.32,
+              "change_pct": 0.36
+            },
+            {
+              "code": "NFLX",
+              "name": "ネットフリックス",
+              "price": 59.99,
+              "change_pct": 0.08
             },
             {
               "code": "META",
               "name": "メタ",
-              "price": 651.17,
-              "change_pct": -1.43
+              "price": 649.34,
+              "change_pct": -0.28
             },
             {
-              "code": "MRK",
-              "name": "メルク",
-              "price": 141.91,
-              "change_pct": -1.35
+              "code": "TSLA",
+              "name": "テスラ",
+              "price": 347.87,
+              "change_pct": -0.33
+            },
+            {
+              "code": "DIS",
+              "name": "ウォルト・ディズニー",
+              "price": 132.41,
+              "change_pct": -0.57
             },
             {
               "code": "VZ",
               "name": "ベライゾン",
-              "price": 48.4,
-              "change_pct": -1.28
+              "price": 48.01,
+              "change_pct": -0.81
             },
             {
-              "code": "PFE",
-              "name": "ファイザー",
-              "price": 28.37,
-              "change_pct": -1.25
+              "code": "KO",
+              "name": "コカ・コーラ",
+              "price": 95.18,
+              "change_pct": -0.94
+            }
+          ],
+          "losers": [
+            {
+              "code": "INTC",
+              "name": "インテル",
+              "price": 53.28,
+              "change_pct": -7.42
             },
             {
-              "code": "LLY",
-              "name": "イーライリリー",
-              "price": 1407.69,
-              "change_pct": -1.15
+              "code": "AMD",
+              "name": "AMD",
+              "price": 407.45,
+              "change_pct": -6.94
+            },
+            {
+              "code": "QCOM",
+              "name": "クアルコム",
+              "price": 151.96,
+              "change_pct": -5.6
+            },
+            {
+              "code": "NVDA",
+              "name": "エヌビディア",
+              "price": 125.57,
+              "change_pct": -5.46
+            },
+            {
+              "code": "UNH",
+              "name": "ユナイテッドヘルス",
+              "price": 346.02,
+              "change_pct": -3.8
+            },
+            {
+              "code": "GOOGL",
+              "name": "アルファベット",
+              "price": 271.98,
+              "change_pct": -3.74
+            },
+            {
+              "code": "CSCO",
+              "name": "シスコシステムズ",
+              "price": 116.08,
+              "change_pct": -3.72
+            },
+            {
+              "code": "MSFT",
+              "name": "マイクロソフト",
+              "price": 441.6,
+              "change_pct": -3.56
+            },
+            {
+              "code": "JNJ",
+              "name": "ジョンソン・エンド・ジョンソン",
+              "price": 257.19,
+              "change_pct": -3.52
+            },
+            {
+              "code": "NKE",
+              "name": "ナイキ",
+              "price": 34.09,
+              "change_pct": -3.29
             }
           ]
         },
@@ -603,81 +603,81 @@
             {
               "code": "AMD",
               "name": "AMD",
-              "price": 437.85,
-              "change_pct": 104.45,
+              "price": 407.45,
+              "change_pct": 90.25,
               "ref_price": 214.16,
               "ref_date": "2025-12-31"
             },
             {
               "code": "CSCO",
               "name": "シスコシステムズ",
-              "price": 120.57,
-              "change_pct": 59.42,
+              "price": 116.08,
+              "change_pct": 53.48,
               "ref_price": 75.63,
               "ref_date": "2025-12-31"
             },
             {
               "code": "INTC",
               "name": "インテル",
-              "price": 57.55,
-              "change_pct": 55.96,
+              "price": 53.28,
+              "change_pct": 44.39,
               "ref_price": 36.9,
               "ref_date": "2025-12-31"
             },
             {
               "code": "CVX",
               "name": "シェブロン",
-              "price": 212.37,
-              "change_pct": 44.42,
+              "price": 210.08,
+              "change_pct": 42.86,
               "ref_price": 147.05,
               "ref_date": "2025-12-31"
             },
             {
               "code": "KO",
               "name": "コカ・コーラ",
-              "price": 96.08,
-              "change_pct": 40.88,
+              "price": 95.18,
+              "change_pct": 39.56,
               "ref_price": 68.199,
               "ref_date": "2025-12-31"
             },
             {
               "code": "XOM",
               "name": "エクソンモービル",
-              "price": 163.31,
-              "change_pct": 39.3,
+              "price": 161.01,
+              "change_pct": 37.34,
               "ref_price": 117.23,
               "ref_date": "2025-12-31"
             },
             {
               "code": "MRK",
               "name": "メルク",
-              "price": 141.91,
-              "change_pct": 37.6,
+              "price": 139.48,
+              "change_pct": 35.25,
               "ref_price": 103.13,
-              "ref_date": "2025-12-31"
-            },
-            {
-              "code": "LLY",
-              "name": "イーライリリー",
-              "price": 1407.69,
-              "change_pct": 31.78,
-              "ref_price": 1068.22,
-              "ref_date": "2025-12-31"
-            },
-            {
-              "code": "JNJ",
-              "name": "ジョンソン・エンド・ジョンソン",
-              "price": 266.58,
-              "change_pct": 31.54,
-              "ref_price": 202.66,
               "ref_date": "2025-12-31"
             },
             {
               "code": "ABBV",
               "name": "アッヴィ",
-              "price": 291.54,
-              "change_pct": 31.41,
+              "price": 293.04,
+              "change_pct": 32.09,
               "ref_price": 221.85,
+              "ref_date": "2025-12-31"
+            },
+            {
+              "code": "LLY",
+              "name": "イーライリリー",
+              "price": 1369.98,
+              "change_pct": 28.25,
+              "ref_price": 1068.22,
+              "ref_date": "2025-12-31"
+            },
+            {
+              "code": "COST",
+              "name": "コストコ",
+              "price": 1066.32,
+              "change_pct": 27.88,
+              "ref_price": 833.86,
               "ref_date": "2025-12-31"
             }
           ],
@@ -685,80 +685,80 @@
             {
               "code": "ORCL",
               "name": "オラクル",
-              "price": 99.35,
-              "change_pct": -48.35,
+              "price": 96.76,
+              "change_pct": -49.69,
               "ref_price": 192.34,
               "ref_date": "2025-12-31"
             },
             {
               "code": "NKE",
               "name": "ナイキ",
-              "price": 35.25,
-              "change_pct": -42.56,
+              "price": 34.09,
+              "change_pct": -44.45,
               "ref_price": 61.369,
               "ref_date": "2025-12-31"
             },
             {
               "code": "ADBE",
               "name": "アドビ",
-              "price": 208.1,
-              "change_pct": -40.54,
+              "price": 204.02,
+              "change_pct": -41.71,
               "ref_price": 349.99,
               "ref_date": "2025-12-31"
             },
             {
               "code": "NFLX",
               "name": "ネットフリックス",
-              "price": 59.94,
-              "change_pct": -36.07,
+              "price": 59.99,
+              "change_pct": -36.02,
               "ref_price": 93.76,
               "ref_date": "2025-12-31"
             },
             {
               "code": "CRM",
               "name": "セールスフォース",
-              "price": 174.77,
-              "change_pct": -33.57,
+              "price": 169.42,
+              "change_pct": -35.61,
               "ref_price": 263.11,
               "ref_date": "2025-12-31"
             },
             {
               "code": "NVDA",
               "name": "エヌビディア",
-              "price": 132.82,
-              "change_pct": -28.5,
+              "price": 125.57,
+              "change_pct": -32.4,
               "ref_price": 185.77,
               "ref_date": "2025-12-31"
             },
             {
               "code": "BA",
               "name": "ボーイング",
-              "price": 162.4,
-              "change_pct": -25.2,
+              "price": 158.04,
+              "change_pct": -27.21,
               "ref_price": 217.12,
               "ref_date": "2025-12-31"
             },
             {
               "code": "TSLA",
               "name": "テスラ",
-              "price": 349.02,
-              "change_pct": -22.39,
+              "price": 347.87,
+              "change_pct": -22.65,
               "ref_price": 449.72,
               "ref_date": "2025-12-31"
             },
             {
               "code": "BAC",
               "name": "バンク・オブ・アメリカ",
-              "price": 46.44,
-              "change_pct": -13.63,
+              "price": 45.32,
+              "change_pct": -15.71,
               "ref_price": 53.767,
               "ref_date": "2025-12-31"
             },
             {
               "code": "GOOGL",
               "name": "アルファベット",
-              "price": 282.54,
-              "change_pct": -9.49,
+              "price": 271.98,
+              "change_pct": -12.87,
               "ref_price": 312.15,
               "ref_date": "2025-12-31"
             }
@@ -770,164 +770,164 @@
             {
               "code": "AMD",
               "name": "AMD",
-              "price": 437.85,
-              "change_pct": 97.57,
-              "ref_price": 221.62,
-              "ref_date": "2025-12-09"
+              "price": 407.45,
+              "change_pct": 84.02,
+              "ref_price": 221.42,
+              "ref_date": "2025-12-10"
             },
             {
               "code": "CSCO",
               "name": "シスコシステムズ",
-              "price": 120.57,
-              "change_pct": 54.45,
-              "ref_price": 78.065,
-              "ref_date": "2025-12-09"
+              "price": 116.08,
+              "change_pct": 47.33,
+              "ref_price": 78.791,
+              "ref_date": "2025-12-10"
             },
             {
               "code": "MRK",
               "name": "メルク",
-              "price": 141.91,
-              "change_pct": 50.77,
-              "ref_price": 94.126,
-              "ref_date": "2025-12-09"
+              "price": 139.48,
+              "change_pct": 47.08,
+              "ref_price": 94.835,
+              "ref_date": "2025-12-10"
             },
             {
               "code": "CVX",
               "name": "シェブロン",
-              "price": 212.37,
-              "change_pct": 48.23,
-              "ref_price": 143.27,
-              "ref_date": "2025-12-09"
-            },
-            {
-              "code": "LLY",
-              "name": "イーライリリー",
-              "price": 1407.69,
-              "change_pct": 44.18,
-              "ref_price": 976.31,
-              "ref_date": "2025-12-09"
-            },
-            {
-              "code": "INTC",
-              "name": "インテル",
-              "price": 57.55,
-              "change_pct": 42.1,
-              "ref_price": 40.5,
-              "ref_date": "2025-12-09"
-            },
-            {
-              "code": "XOM",
-              "name": "エクソンモービル",
-              "price": 163.31,
-              "change_pct": 41.77,
-              "ref_price": 115.2,
-              "ref_date": "2025-12-09"
+              "price": 210.08,
+              "change_pct": 43.81,
+              "ref_price": 146.08,
+              "ref_date": "2025-12-10"
             },
             {
               "code": "KO",
               "name": "コカ・コーラ",
-              "price": 96.08,
-              "change_pct": 40.52,
-              "ref_price": 68.375,
-              "ref_date": "2025-12-09"
+              "price": 95.18,
+              "change_pct": 38.97,
+              "ref_price": 68.492,
+              "ref_date": "2025-12-10"
             },
             {
-              "code": "JNJ",
-              "name": "ジョンソン・エンド・ジョンソン",
-              "price": 266.58,
-              "change_pct": 36.14,
-              "ref_price": 195.82,
-              "ref_date": "2025-12-09"
+              "code": "LLY",
+              "name": "イーライリリー",
+              "price": 1369.98,
+              "change_pct": 38.71,
+              "ref_price": 987.66,
+              "ref_date": "2025-12-10"
+            },
+            {
+              "code": "XOM",
+              "name": "エクソンモービル",
+              "price": 161.01,
+              "change_pct": 38.26,
+              "ref_price": 116.45,
+              "ref_date": "2025-12-10"
+            },
+            {
+              "code": "ABBV",
+              "name": "アッヴィ",
+              "price": 293.04,
+              "change_pct": 34.03,
+              "ref_price": 218.64,
+              "ref_date": "2025-12-10"
             },
             {
               "code": "V",
               "name": "ビザ",
-              "price": 439.72,
-              "change_pct": 35.74,
-              "ref_price": 323.95,
-              "ref_date": "2025-12-09"
+              "price": 430.51,
+              "change_pct": 33.21,
+              "ref_price": 323.19,
+              "ref_date": "2025-12-10"
+            },
+            {
+              "code": "INTC",
+              "name": "インテル",
+              "price": 53.28,
+              "change_pct": 30.65,
+              "ref_price": 40.78,
+              "ref_date": "2025-12-10"
             }
           ],
           "losers": [
             {
               "code": "ORCL",
               "name": "オラクル",
-              "price": 99.35,
-              "change_pct": -54.55,
-              "ref_price": 218.61,
-              "ref_date": "2025-12-09"
+              "price": 96.76,
+              "change_pct": -56.03,
+              "ref_price": 220.07,
+              "ref_date": "2025-12-10"
             },
             {
               "code": "NKE",
               "name": "ナイキ",
-              "price": 35.25,
-              "change_pct": -42.22,
-              "ref_price": 61.002,
-              "ref_date": "2025-12-09"
+              "price": 34.09,
+              "change_pct": -46.21,
+              "ref_price": 63.372,
+              "ref_date": "2025-12-10"
             },
             {
               "code": "ADBE",
               "name": "アドビ",
-              "price": 208.1,
-              "change_pct": -39.56,
-              "ref_price": 344.32,
-              "ref_date": "2025-12-09"
-            },
-            {
-              "code": "NFLX",
-              "name": "ネットフリックス",
-              "price": 59.94,
-              "change_pct": -38.02,
-              "ref_price": 96.71,
-              "ref_date": "2025-12-09"
+              "price": 204.02,
+              "change_pct": -40.54,
+              "ref_price": 343.13,
+              "ref_date": "2025-12-10"
             },
             {
               "code": "CRM",
               "name": "セールスフォース",
-              "price": 174.77,
-              "change_pct": -32.48,
-              "ref_price": 258.82,
-              "ref_date": "2025-12-09"
+              "price": 169.42,
+              "change_pct": -35.33,
+              "ref_price": 261.98,
+              "ref_date": "2025-12-10"
+            },
+            {
+              "code": "NFLX",
+              "name": "ネットフリックス",
+              "price": 59.99,
+              "change_pct": -35.29,
+              "ref_price": 92.71,
+              "ref_date": "2025-12-10"
             },
             {
               "code": "NVDA",
               "name": "エヌビディア",
-              "price": 132.82,
-              "change_pct": -27.91,
-              "ref_price": 184.24,
-              "ref_date": "2025-12-09"
+              "price": 125.57,
+              "change_pct": -31.4,
+              "ref_price": 183.06,
+              "ref_date": "2025-12-10"
             },
             {
               "code": "TSLA",
               "name": "テスラ",
-              "price": 349.02,
-              "change_pct": -21.6,
-              "ref_price": 445.17,
-              "ref_date": "2025-12-09"
+              "price": 347.87,
+              "change_pct": -22.94,
+              "ref_price": 451.45,
+              "ref_date": "2025-12-10"
             },
             {
               "code": "AVGO",
               "name": "ブロードコム",
-              "price": 316.37,
-              "change_pct": -21.55,
-              "ref_price": 403.29,
-              "ref_date": "2025-12-09"
+              "price": 322.66,
+              "change_pct": -21.29,
+              "ref_price": 409.92,
+              "ref_date": "2025-12-10"
             },
             {
               "code": "BA",
               "name": "ボーイング",
-              "price": 162.4,
-              "change_pct": -18.95,
-              "ref_price": 200.37,
-              "ref_date": "2025-12-09"
+              "price": 158.04,
+              "change_pct": -20.47,
+              "ref_price": 198.72,
+              "ref_date": "2025-12-10"
             },
             {
-              "code": "BAC",
-              "name": "バンク・オブ・アメリカ",
-              "price": 46.44,
-              "change_pct": -11.27,
-              "ref_price": 52.34,
-              "ref_date": "2025-12-09"
+              "code": "QCOM",
+              "name": "クアルコム",
+              "price": 151.96,
+              "change_pct": -14.83,
+              "ref_price": 178.41,
+              "ref_date": "2025-12-10"
             }
           ]
         }
