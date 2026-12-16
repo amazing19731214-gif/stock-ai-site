@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-15 13:47",
+  "updated_at": "2026-12-16 12:36",
   "items": [
     {
       "name": "ドル/円",
       "ticker": "JPY=X",
-      "data_date": "2026-12-15",
-      "price": 161.8,
-      "change_pct": 0.24,
+      "data_date": "2026-12-16",
+      "price": 161.94,
+      "change_pct": 0.11,
       "horizons": [
         {
           "key": "1d",
@@ -14,27 +14,27 @@
           "direction": "上昇",
           "strength": "弱め",
           "score": 1,
-          "range_low": 161.3,
-          "range_high": 162.29,
+          "range_low": 161.44,
+          "range_high": 162.44,
           "backtest": {
             "days": 461,
-            "hit_rate": 48.4,
-            "always_up_rate": 54.4
+            "hit_rate": 48.6,
+            "always_up_rate": 54.6
           },
           "ml": {
             "direction": "上昇",
             "strength": "強め",
-            "prob_up": 60.8,
+            "prob_up": 61.2,
             "backtest": {
-              "days": 397,
-              "hit_rate": 51.9
+              "days": 396,
+              "hit_rate": 52.0
             }
           },
           "reasons": [
             "5日平均が25日平均より上",
             "現在値が25日平均より上",
-            "RSI 79（買われすぎ気味）",
-            "直近5日の値動き +0.9%"
+            "RSI 80（買われすぎ気味）",
+            "直近5日の値動き +0.7%"
           ]
         },
         {
@@ -43,20 +43,20 @@
           "direction": "上昇",
           "strength": "強め",
           "score": 4,
-          "range_low": 159.51,
-          "range_high": 164.08,
+          "range_low": 159.65,
+          "range_high": 164.22,
           "backtest": {
-            "days": 423,
-            "hit_rate": 50.6,
+            "days": 424,
+            "hit_rate": 50.7,
             "always_up_rate": 58.6
           },
           "ml": {
             "direction": "上昇",
             "strength": "強め",
-            "prob_up": 65.5,
+            "prob_up": 66.0,
             "backtest": {
-              "days": 474,
-              "hit_rate": 57.0
+              "days": 475,
+              "hit_rate": 57.1
             }
           },
           "reasons": [
@@ -72,8 +72,8 @@
           "direction": "上昇",
           "strength": "弱め",
           "score": 2,
-          "range_low": 157.84,
-          "range_high": 165.75,
+          "range_low": 157.98,
+          "range_high": 165.9,
           "backtest": {
             "days": 398,
             "hit_rate": 46.5,
@@ -82,10 +82,10 @@
           "ml": {
             "direction": "上昇",
             "strength": "強め",
-            "prob_up": 66.1,
+            "prob_up": 66.0,
             "backtest": {
-              "days": 487,
-              "hit_rate": 57.5
+              "days": 488,
+              "hit_rate": 57.6
             }
           },
           "reasons": [
@@ -97,7 +97,6 @@
         }
       ],
       "history": [
-        160.42,
         160.6,
         161.29,
         161.43,
@@ -226,12 +225,21 @@
         161.09,
         161.56,
         161.41,
-        161.8
+        161.76,
+        161.94
       ],
       "live": {
-        "days": 33,
-        "hits": 17,
+        "days": 34,
+        "hits": 18,
         "recent": [
+          {
+            "name": "ドル/円",
+            "data_date": "2026-12-15",
+            "base": 161.8,
+            "direction": "上昇",
+            "result": "的中",
+            "actual": 161.94
+          },
           {
             "name": "ドル/円",
             "data_date": "2026-12-11",
@@ -303,14 +311,6 @@
             "direction": "上昇",
             "result": "的中",
             "actual": 159.59
-          },
-          {
-            "name": "ドル/円",
-            "data_date": "2026-11-26",
-            "base": 159.29,
-            "direction": "上昇",
-            "result": "的中",
-            "actual": 159.52
           }
         ]
       }
@@ -318,9 +318,9 @@
     {
       "name": "日経平均",
       "ticker": "^N225",
-      "data_date": "2026-12-15",
-      "price": 58058.0,
-      "change_pct": -1.07,
+      "data_date": "2026-12-16",
+      "price": 57484.8,
+      "change_pct": -2.04,
       "horizons": [
         {
           "key": "1d",
@@ -328,8 +328,8 @@
           "direction": "下落",
           "strength": "強め",
           "score": -3,
-          "range_low": 56896.9,
-          "range_high": 59219.2,
+          "range_low": 56328.4,
+          "range_high": 58641.2,
           "backtest": {
             "days": 488,
             "hit_rate": 47.1,
@@ -338,17 +338,17 @@
           "ml": {
             "direction": "上昇",
             "strength": "強め",
-            "prob_up": 62.6,
+            "prob_up": 64.3,
             "backtest": {
-              "days": 385,
-              "hit_rate": 52.7
+              "days": 391,
+              "hit_rate": 52.2
             }
           },
           "reasons": [
             "5日平均が25日平均より下",
             "現在値が25日平均より下",
-            "RSI 54（中立圏）",
-            "直近5日の値動き -3.3%"
+            "RSI 52（中立圏）",
+            "直近5日の値動き -4.2%"
           ]
         },
         {
@@ -357,8 +357,8 @@
           "direction": "下落",
           "strength": "強め",
           "score": -4,
-          "range_low": 52737.1,
-          "range_high": 63378.9,
+          "range_low": 52185.6,
+          "range_high": 62784.0,
           "backtest": {
             "days": 410,
             "hit_rate": 65.4,
@@ -367,17 +367,17 @@
           "ml": {
             "direction": "上昇",
             "strength": "強め",
-            "prob_up": 75.4,
+            "prob_up": 76.6,
             "backtest": {
-              "days": 465,
-              "hit_rate": 43.7
+              "days": 464,
+              "hit_rate": 43.5
             }
           },
           "reasons": [
             "現在値が25日平均より下",
             "25日平均が75日平均より下",
             "25日平均の向きが下向き",
-            "直近3ヶ月の値動き -10.9%"
+            "直近3ヶ月の値動き -11.8%"
           ]
         },
         {
@@ -386,8 +386,8 @@
           "direction": "下落",
           "strength": "弱め",
           "score": -2,
-          "range_low": 48842.0,
-          "range_high": 67274.1,
+          "range_low": 48306.3,
+          "range_high": 66663.2,
           "backtest": {
             "days": 445,
             "hit_rate": 53.9,
@@ -396,17 +396,17 @@
           "ml": {
             "direction": "上昇",
             "strength": "強め",
-            "prob_up": 78.8,
+            "prob_up": 80.5,
             "backtest": {
-              "days": 477,
-              "hit_rate": 32.7
+              "days": 479,
+              "hit_rate": 32.8
             }
           },
           "reasons": [
             "現在値が75日平均より下",
             "75日平均が200日平均より上",
             "75日平均の向きが下向き",
-            "直近6ヶ月の値動き -9.5%"
+            "直近6ヶ月の値動き -10.4%"
           ]
         }
       ],
@@ -540,12 +540,20 @@
         59814.0,
         57564.6,
         58683.6,
-        58058.0
+        57484.8
       ],
       "live": {
-        "days": 28,
-        "hits": 11,
+        "days": 29,
+        "hits": 12,
         "recent": [
+          {
+            "name": "日経平均",
+            "data_date": "2026-12-15",
+            "base": 58058.0,
+            "direction": "下落",
+            "result": "的中",
+            "actual": 57484.8
+          },
           {
             "name": "日経平均",
             "data_date": "2026-12-10",
@@ -617,14 +625,6 @@
             "direction": "下落",
             "result": "はずれ",
             "actual": 57499.2
-          },
-          {
-            "name": "日経平均",
-            "data_date": "2026-11-24",
-            "base": 58644.6,
-            "direction": "下落",
-            "result": "的中",
-            "actual": 57011.6
           }
         ]
       }
@@ -632,9 +632,9 @@
     {
       "name": "S&P500",
       "ticker": "^GSPC",
-      "data_date": "2026-12-14",
-      "price": 6984.58,
-      "change_pct": -1.15,
+      "data_date": "2026-12-15",
+      "price": 6893.46,
+      "change_pct": -1.3,
       "horizons": [
         {
           "key": "1d",
@@ -642,27 +642,27 @@
           "direction": "下落",
           "strength": "強め",
           "score": -3,
-          "range_low": 6891.2,
-          "range_high": 7077.96,
+          "range_low": 6801.94,
+          "range_high": 6984.98,
           "backtest": {
             "days": 480,
             "hit_rate": 50.0,
-            "always_up_rate": 53.8
+            "always_up_rate": 53.6
           },
           "ml": {
             "direction": "上昇",
             "strength": "弱め",
-            "prob_up": 53.6,
+            "prob_up": 53.4,
             "backtest": {
-              "days": 399,
-              "hit_rate": 48.9
+              "days": 406,
+              "hit_rate": 49.8
             }
           },
           "reasons": [
             "5日平均が25日平均より下",
             "現在値が25日平均より下",
-            "RSI 35（中立圏）",
-            "直近5日の値動き -3.3%"
+            "RSI 32（中立圏）",
+            "直近5日の値動き -5.0%"
           ]
         },
         {
@@ -671,19 +671,19 @@
           "direction": "下落",
           "strength": "強め",
           "score": -4,
-          "range_low": 6556.67,
-          "range_high": 7412.49,
+          "range_low": 6474.06,
+          "range_high": 7312.86,
           "backtest": {
             "days": 447,
             "hit_rate": 58.2,
-            "always_up_rate": 62.4
+            "always_up_rate": 62.2
           },
           "ml": {
             "direction": "上昇",
             "strength": "強め",
-            "prob_up": 78.0,
+            "prob_up": 77.3,
             "backtest": {
-              "days": 477,
+              "days": 475,
               "hit_rate": 58.1
             }
           },
@@ -691,7 +691,7 @@
             "現在値が25日平均より下",
             "25日平均が75日平均より下",
             "25日平均の向きが下向き",
-            "直近3ヶ月の値動き -7.9%"
+            "直近3ヶ月の値動き -8.7%"
           ]
         },
         {
@@ -700,32 +700,31 @@
           "direction": "下落",
           "strength": "弱め",
           "score": -2,
-          "range_low": 6243.42,
-          "range_high": 7725.75,
+          "range_low": 6167.03,
+          "range_high": 7619.89,
           "backtest": {
             "days": 488,
-            "hit_rate": 59.8,
-            "always_up_rate": 75.0
+            "hit_rate": 59.6,
+            "always_up_rate": 74.8
           },
           "ml": {
             "direction": "上昇",
             "strength": "強め",
-            "prob_up": 95.1,
+            "prob_up": 95.5,
             "backtest": {
               "days": 490,
-              "hit_rate": 73.3
+              "hit_rate": 73.1
             }
           },
           "reasons": [
             "現在値が75日平均より下",
             "75日平均が200日平均より上",
             "75日平均の向きが下向き",
-            "直近6ヶ月の値動き -7.5%"
+            "直近6ヶ月の値動き -8.2%"
           ]
         }
       ],
       "history": [
-        7266.99,
         7394.3,
         7431.46,
         7554.29,
@@ -854,12 +853,21 @@
         7258.07,
         7046.57,
         7066.17,
-        6984.58
+        6984.58,
+        6893.46
       ],
       "live": {
-        "days": 33,
-        "hits": 21,
+        "days": 34,
+        "hits": 22,
         "recent": [
+          {
+            "name": "S&P500",
+            "data_date": "2026-12-14",
+            "base": 6984.58,
+            "direction": "下落",
+            "result": "的中",
+            "actual": 6893.46
+          },
           {
             "name": "S&P500",
             "data_date": "2026-12-11",
@@ -931,14 +939,6 @@
             "direction": "下落",
             "result": "はずれ",
             "actual": 7404.2
-          },
-          {
-            "name": "S&P500",
-            "data_date": "2026-11-27",
-            "base": 7293.88,
-            "direction": "下落",
-            "result": "はずれ",
-            "actual": 7344.49
           }
         ]
       }
@@ -946,9 +946,9 @@
     {
       "name": "NASDAQ総合",
       "ticker": "^IXIC",
-      "data_date": "2026-12-14",
-      "price": 23308.8,
-      "change_pct": -1.18,
+      "data_date": "2026-12-15",
+      "price": 23106.4,
+      "change_pct": -0.87,
       "horizons": [
         {
           "key": "1d",
@@ -956,27 +956,27 @@
           "direction": "下落",
           "strength": "強め",
           "score": -3,
-          "range_low": 22877.9,
-          "range_high": 23739.6,
+          "range_low": 22685.5,
+          "range_high": 23527.4,
           "backtest": {
             "days": 475,
             "hit_rate": 52.4,
-            "always_up_rate": 54.4
+            "always_up_rate": 54.2
           },
           "ml": {
             "direction": "どちらとも言えない",
             "strength": "",
-            "prob_up": 48.7,
+            "prob_up": 50.3,
             "backtest": {
-              "days": 415,
-              "hit_rate": 52.0
+              "days": 409,
+              "hit_rate": 51.3
             }
           },
           "reasons": [
             "5日平均が25日平均より下",
             "現在値が25日平均より下",
-            "RSI 41（中立圏）",
-            "直近5日の値動き -2.2%"
+            "RSI 43（中立圏）",
+            "直近5日の値動き -3.8%"
           ]
         },
         {
@@ -985,27 +985,27 @@
           "direction": "下落",
           "strength": "強め",
           "score": -4,
-          "range_low": 21334.4,
-          "range_high": 25283.1,
+          "range_low": 21177.3,
+          "range_high": 25035.5,
           "backtest": {
             "days": 435,
             "hit_rate": 57.7,
-            "always_up_rate": 60.0
+            "always_up_rate": 59.8
           },
           "ml": {
             "direction": "上昇",
             "strength": "強め",
-            "prob_up": 72.2,
+            "prob_up": 74.3,
             "backtest": {
               "days": 480,
-              "hit_rate": 54.8
+              "hit_rate": 54.6
             }
           },
           "reasons": [
             "現在値が25日平均より下",
             "25日平均が75日平均より下",
             "25日平均の向きが下向き",
-            "直近3ヶ月の値動き -10.3%"
+            "直近3ヶ月の値動き -11.1%"
           ]
         },
         {
@@ -1014,32 +1014,31 @@
           "direction": "下落",
           "strength": "弱め",
           "score": -2,
-          "range_low": 19889.0,
-          "range_high": 26728.5,
+          "range_low": 19765.2,
+          "range_high": 26447.7,
           "backtest": {
             "days": 461,
-            "hit_rate": 53.4,
-            "always_up_rate": 69.8
+            "hit_rate": 53.1,
+            "always_up_rate": 69.6
           },
           "ml": {
             "direction": "上昇",
             "strength": "強め",
-            "prob_up": 97.8,
+            "prob_up": 98.6,
             "backtest": {
-              "days": 485,
-              "hit_rate": 58.1
+              "days": 484,
+              "hit_rate": 58.9
             }
           },
           "reasons": [
             "現在値が75日平均より下",
             "75日平均が200日平均より上",
             "75日平均の向きが下向き",
-            "直近6ヶ月の値動き -12.6%"
+            "直近6ヶ月の値動き -12.4%"
           ]
         }
       ],
       "history": [
-        25169.5,
         25809.7,
         25888.8,
         26683.9,
@@ -1168,12 +1167,21 @@
         24063.4,
         23334.3,
         23588.0,
-        23308.8
+        23308.8,
+        23106.4
       ],
       "live": {
-        "days": 34,
-        "hits": 20,
+        "days": 35,
+        "hits": 21,
         "recent": [
+          {
+            "name": "NASDAQ総合",
+            "data_date": "2026-12-14",
+            "base": 23308.8,
+            "direction": "下落",
+            "result": "的中",
+            "actual": 23106.4
+          },
           {
             "name": "NASDAQ総合",
             "data_date": "2026-12-11",
@@ -1245,14 +1253,6 @@
             "direction": "下落",
             "result": "はずれ",
             "actual": 24800.1
-          },
-          {
-            "name": "NASDAQ総合",
-            "data_date": "2026-11-27",
-            "base": 24104.5,
-            "direction": "下落",
-            "result": "はずれ",
-            "actual": 24479.2
           }
         ]
       }
