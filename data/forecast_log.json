@@ -1074,12 +1074,28 @@
     "data_date": "2026-12-15",
     "base": 6893.46,
     "direction": "下落",
-    "result": null
+    "result": "はずれ",
+    "actual": 6961.07
   },
   {
     "name": "NASDAQ総合",
     "data_date": "2026-12-15",
     "base": 23106.4,
+    "direction": "下落",
+    "result": "はずれ",
+    "actual": 23392.9
+  },
+  {
+    "name": "S&P500",
+    "data_date": "2026-12-16",
+    "base": 6961.07,
+    "direction": "下落",
+    "result": null
+  },
+  {
+    "name": "NASDAQ総合",
+    "data_date": "2026-12-16",
+    "base": 23392.9,
     "direction": "下落",
     "result": null
   }
