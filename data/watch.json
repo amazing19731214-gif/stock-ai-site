@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 03:46",
+  "updated_at": "2026-12-17 23:58",
   "watchlist": [
     {
       "name": "キオクシアHD",
@@ -7,32 +7,32 @@
       "code": "285A",
       "reason": "ウォッチリスト",
       "market": "jp",
-      "price": 8702.0,
-      "change_pct": -1.34,
-      "change5_pct": -12.47,
-      "vol_ratio": 0.9,
-      "listed_days": 483,
+      "price": 9690.0,
+      "change_pct": 10.72,
+      "change5_pct": 1.72,
+      "vol_ratio": 1.2,
+      "listed_days": 485,
       "horizons": [
         {
           "key": "1d",
           "label": "明日",
-          "direction": "下落",
-          "strength": "弱め",
-          "score": -1,
-          "range_low": 8122.98,
-          "range_high": 9281.02,
+          "direction": "上昇",
+          "strength": "強め",
+          "score": 3,
+          "range_low": 9030.18,
+          "range_high": 10349.8,
           "backtest": {
-            "days": 127,
-            "hit_rate": 49.6,
-            "always_up_rate": 51.5
+            "days": 129,
+            "hit_rate": 48.8,
+            "always_up_rate": 52.2
           },
           "ml": {
             "direction": "上昇",
             "strength": "弱め",
-            "prob_up": 57.7,
+            "prob_up": 59.5,
             "backtest": {
-              "days": 118,
-              "hit_rate": 47.5
+              "days": 120,
+              "hit_rate": 48.3
             }
           }
         },
@@ -40,22 +40,22 @@
           "key": "1m",
           "label": "1ヶ月後",
           "direction": "下落",
-          "strength": "強め",
-          "score": -4,
-          "range_low": 6048.6,
-          "range_high": 11355.4,
+          "strength": "弱め",
+          "score": -2,
+          "range_low": 6666.33,
+          "range_high": 12713.7,
           "backtest": {
-            "days": 62,
-            "hit_rate": 53.2,
-            "always_up_rate": 28.3
+            "days": 64,
+            "hit_rate": 51.6,
+            "always_up_rate": 29.8
           },
           "ml": {
             "direction": "上昇",
-            "strength": "強め",
-            "prob_up": 67.7,
+            "strength": "弱め",
+            "prob_up": 55.0,
             "backtest": {
-              "days": 92,
-              "hit_rate": 33.7
+              "days": 94,
+              "hit_rate": 35.1
             }
           }
         },
@@ -65,12 +65,12 @@
           "direction": "下落",
           "strength": "強め",
           "score": -4,
-          "range_low": 4106.17,
-          "range_high": 13297.8,
+          "range_low": 4452.85,
+          "range_high": 14927.1,
           "backtest": {
-            "days": 221,
-            "hit_rate": 63.8,
-            "always_up_rate": 63.8
+            "days": 223,
+            "hit_rate": 63.2,
+            "always_up_rate": 63.2
           },
           "ml": {
             "direction": "データ不足",
@@ -84,8 +84,6 @@
         }
       ],
       "history": [
-        26002.7,
-        23919.6,
         25440.3,
         23460.3,
         25104.2,
@@ -213,7 +211,9 @@
         9526.0,
         8750.0,
         8820.0,
-        8702.0
+        8702.0,
+        8752.0,
+        9690.0
       ]
     }
   ],
